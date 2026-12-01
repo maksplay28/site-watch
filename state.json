@@ -1,12 +1,12 @@
 {
- "status": "down",
- "since": 1796100478134,
+ "status": "up",
+ "since": 1796166935123,
  "domain": {
   "expiry": "2027-07-15",
   "sent": []
  },
- "domainCheckedOn": "2026-12-01",
- "lastRunOn": "2026-12-01",
- "reasonKey": "orders",
- "lastAlertAt": 1796100478134
+ "domainCheckedOn": "2026-12-02",
+ "lastRunOn": "2026-12-02",
+ "reasonKey": "",
+ "lastAlertAt": 0
 }
