@@ -8,5 +8,6 @@
  "domainCheckedOn": "2026-12-20",
  "lastRunOn": "2026-12-20",
  "reasonKey": "",
- "lastAlertAt": 0
+ "lastAlertAt": 0,
+ "paymentReminder": "2026-12"
 }
