@@ -5,8 +5,8 @@
   "expiry": "2027-07-15",
   "sent": []
  },
- "domainCheckedOn": "2026-12-31",
- "lastRunOn": "2026-12-31",
+ "domainCheckedOn": "2027-01-01",
+ "lastRunOn": "2027-01-01",
  "reasonKey": "",
  "lastAlertAt": 0,
  "paymentReminder": "2026-12"
